@@ -1,0 +1,10 @@
+# Environment variables
+.env
+
+# Go binaries (ถ้า build ออกมา)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
